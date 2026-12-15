@@ -26,7 +26,9 @@ docker run --rm -p 8080:8080 huong-btc789-ltweb
 
 Mở http://localhost:8080/.
 
-## Render`r`n`r`nRepository có Render Blueprint trong `render.yaml`, khai báo Web Service Docker tên `huong-btc789-ltweb` trên gói free. Chọn **New → Blueprint** trong Render Dashboard và kết nối repository này. Dịch vụ đọc cổng `PORT` Render cấp, mặc định 8080 khi chạy local.
+## Render
+
+Repository có Render Blueprint trong `render.yaml`, khai báo Web Service Docker tên `huong-btc789-ltweb` trên gói free. Chọn **New → Blueprint** trong Render Dashboard và kết nối repository này. Dịch vụ đọc cổng `PORT` Render cấp, mặc định 8080 khi chạy local.`render.yaml`, khai báo Web Service Docker tên `huong-btc789-ltweb` trên gói free. Chọn **New → Blueprint** trong Render Dashboard và kết nối repository này. Dịch vụ đọc cổng `PORT` Render cấp, mặc định 8080 khi chạy local.
 
 ## Công nghệ
 
