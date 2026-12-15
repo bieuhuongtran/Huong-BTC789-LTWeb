@@ -1,4 +1,4 @@
-﻿# Bài 1 – Murach Java Web Chapters 7–9
+# Bài 1 – Murach Java Web Chapters 7–9
 
 Ứng dụng Java Servlet/JSP độc lập để thực hành Cookies, Sessions, EL, JSTL, Music Store và Shopping Cart.
 
@@ -26,9 +26,7 @@ docker run --rm -p 8080:8080 huong-btc789-ltweb
 
 Mở http://localhost:8080/.
 
-## Render
-
-Tạo Web Service từ repository này, chọn Docker và đặt tên `huong-btc789-ltweb`. Dịch vụ đọc cổng `PORT` do Render cung cấp, mặc định 8080 khi chạy local.
+## Render`r`n`r`nRepository có Render Blueprint trong `render.yaml`, khai báo Web Service Docker tên `huong-btc789-ltweb` trên gói free. Chọn **New → Blueprint** trong Render Dashboard và kết nối repository này. Dịch vụ đọc cổng `PORT` Render cấp, mặc định 8080 khi chạy local.
 
 ## Công nghệ
 
