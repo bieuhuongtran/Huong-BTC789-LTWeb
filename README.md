@@ -1,4 +1,4 @@
-# Bài 1 – Murach Java Web Chapters 7–9
+﻿# Bài 1 – Murach Java Web Chapters 7–9
 
 Ứng dụng Java Servlet/JSP độc lập để thực hành Cookies, Sessions, EL, JSTL, Music Store và Shopping Cart.
 
@@ -28,9 +28,8 @@ Mở http://localhost:8080/.
 
 ## Render
 
-Repository có Render Blueprint trong `render.yaml`, khai báo Web Service Docker tên `huong-btc789-ltweb` trên gói free. Chọn **New → Blueprint** trong Render Dashboard và kết nối repository này. Dịch vụ đọc cổng `PORT` Render cấp, mặc định 8080 khi chạy local.`render.yaml`, khai báo Web Service Docker tên `huong-btc789-ltweb` trên gói free. Chọn **New → Blueprint** trong Render Dashboard và kết nối repository này. Dịch vụ đọc cổng `PORT` Render cấp, mặc định 8080 khi chạy local.
+Repository có Render Blueprint trong `render.yaml`, khai báo Web Service Docker tên `huong-btc789-ltweb` trên gói free. Chọn **New → Blueprint** trong Render Dashboard và kết nối repository này. Dịch vụ đọc cổng `PORT` Render cấp, mặc định 8080 khi chạy local.
 
 ## Công nghệ
 
-Java 17, Jakarta Servlet 6, JSP 3.1, JSTL 3, Maven, Tomcat 11.
-
+Java 17, Jakarta Servlet 6, JSP 3.1, JSTL 3, Maven, Tomcat 10.1.
